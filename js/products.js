@@ -65,7 +65,20 @@ const products = [
     { name: "Blue", color: "#579bd5", image: "images/33.jpg" }
   ]
 },
-  { name: "Circle", category: "earrings", style: "other", image: "images/24.jpg" },
+  {
+  name: "Squares",
+  category: "earrings",
+  style: "other",
+  variants: [
+    { name: "White", color: "#f5f5f5", image: "images/77.jpg" },
+    { name: "Yellow", color: "#e4d061", image: "images/92.jpg" },
+    { name: "Green", color: "#55a96b", image: "images/78.jpg" },
+    { name: "Blue", color: "#579bd5", image: "images/79.jpg" },
+    { name: "Pink", color: "#e98eae", image: "images/80.jpg" }
+  ]
+},
+  { name: "Skull", category: "earrings", style: "other", image: "images/81.jpg" },
+
 
 
 
@@ -130,6 +143,8 @@ const products = [
     { name: "Black", color: "#0e0e0e", image: "images/75.jpg" } // تعديل
   ]
 },
+  { name: "Teddy - Mr Bean", category: "customized", style: "Other", image: "images/82.jpg" },
+
   //{ name: "", category: "bag", style: "other", image: "images/.jpg" },
   
 
@@ -152,6 +167,22 @@ const products = [
   { name: "Jinx", category: "customized", style: "game", image: "images/14.jpg" },
   { name: "Daichi Sawamura", category: "customized", style: "anime", image: "images/08.jpg" },
   { name: "Tails", category: "customized", style: "game", image: "images/07.jpg" },
+  {
+  name: "Star",
+  category: "customized",
+  style: "other",
+  variants: [
+    { name: "Pink", color: "#e98eae", image: "images/85.jpg" },
+    { name: "Blue", color: "#579bd5", image: "images/86.jpg" },
+  ]
+},
+  { name: "Cats", category: "customized", style: "other", image: "images/83.jpg" },
+  { name: "Diamond", category: "customized", style: "other", image: "images/84.jpg" },
+  { name: "Jimin", category: "customized", style: "other", image: "images/87.jpg" },
+  { name: "Suga", category: "customized", style: "other", image: "images/91.jpg" },
+  { name: "All Might", category: "customized", style: "anime", image: "images/88.jpg" },
+  { name: "Road Runner - Looney Tunes", category: "customized", style: "cartoon", image: "images/89.jpg" },
+  { name: "Puss - Shrek", category: "customized", style: "cartoon", image: "images/90.jpg" },
   { name: "Sonic", category: "customized", style: "game", image: "images/06.jpg" },
   { name: "Pikachu", category: "customized", style: "cartoon", image: "images/10.jpg" },
   { name: "Pascal", category: "customized", style: "cartoon", image: "images/13.jpg" },
