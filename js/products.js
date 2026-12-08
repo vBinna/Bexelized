@@ -143,7 +143,7 @@ const products = [
     { name: "Black", color: "#0e0e0e", image: "images/75.jpg" } // تعديل
   ]
 },
-  { name: "Teddy - Mr Bean", category: "customized", style: "Other", image: "images/82.jpg" },
+  { name: "Teddy - Mr Bean", category: "bag", style: "Other", image: "images/82.jpg" },
 
   //{ name: "", category: "bag", style: "other", image: "images/.jpg" },
   
