@@ -41,6 +41,9 @@ const products = [
   { name: "Kuromi", category: "earrings", style: "cartoon", image: "images/23.jpg" },
   { name: "Knives with Blood", category: "earrings", style: "other", image: "images/34.jpg" },
   { name: "Snoopy", category: "earrings", style: "cartoon", image: "images/20.jpg" },
+  { name: "Skeleton", category: "earrings", style: "other", image: "images/99.jpg" },
+  { name: "Shark", category: "earrings", style: "other", image: "images/100.jpg" },
+  { name: "Dumbbell", category: "earrings", style: "other", image: "images/101.jpg" },
 {
   name: "Fionka",
   category: "earrings",
@@ -173,9 +176,22 @@ const products = [
   style: "other",
   variants: [
     { name: "Pink", color: "#e98eae", image: "images/85.jpg" },
-    { name: "Blue", color: "#579bd5", image: "images/86.jpg" },
+    { name: "Blue", color: "#579bd5", image: "images/86.jpg" }
+  ]
+  },
+  {
+  name: "KPop Demon Hunters",
+  category: "customized",
+  style: "cartoon",
+  variants: [
+    { name: "Rumi", color: "#9b78c9", image: "images/95.jpg" },
+    { name: "Mira", color: "#e98eae", image: "images/94.jpg" },
+    { name: "Zoey", color: "#579bd5", image: "images/93.jpg" }
   ]
 },
+  { name: "Girl", category: "customized", style: "other", image: "images/96.jpg" },
+  { name: "Plankton", category: "customized", style: "cartoon", image: "images/97.jpg" },
+  { name: "Whale", category: "customized", style: "other", image: "images/98.jpg" },
   { name: "Cats", category: "customized", style: "other", image: "images/83.jpg" },
   { name: "Diamond", category: "customized", style: "other", image: "images/84.jpg" },
   { name: "Jimin", category: "customized", style: "other", image: "images/87.jpg" },
