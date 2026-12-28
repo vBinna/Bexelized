@@ -146,7 +146,7 @@ const products = [
     { name: "Black", color: "#0e0e0e", image: "images/75.jpg" } // تعديل
   ]
 },
-  { name: "Teddy - Mr Bean", category: "bag", style: "Other", image: "images/82.jpg" },
+  { name: "Teddy - Mr Bean", category: "bag", style: "other", image: "images/82.jpg" },
 
   //{ name: "", category: "bag", style: "other", image: "images/.jpg" },
   
@@ -177,7 +177,7 @@ const products = [
   { name: "Cute", category: "customized", style: "other", image: "images/110.jpg" },  
   { name: "Crash Bandicoot", category: "customized", style: "game", image: "images/106.jpg" },  
   { name: "Colorful Butterfly", category: "customized", style: "other", image: "images/109.jpg" },  
-  { name: "Colorful Coaster", category: "customized", style: "game", image: "images/111.jpg" },
+  { name: "Colorful Coaster", category: "customized", style: "other", image: "images/111.jpg" },
   { name: "Kratos", category: "customized", style: "game", image: "images/107.jpg" },
   { name: "Fish", category: "customized", style: "other", image: "images/108.jpg" },
   { name: "Skeleton", category: "customized", style: "other", image: "images/113.jpg" },
