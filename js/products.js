@@ -160,8 +160,6 @@ const products = [
   { name: "Kayn", category: "hanging", style: "game", image: "images/04.jpg" },
 
 
-
-  
 // CUSTOMIZED
 
   { name: "Luffy", category: "customized", style: "anime", image: "images/102.jpg" },
