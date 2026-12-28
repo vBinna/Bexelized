@@ -164,6 +164,21 @@ const products = [
   
 // CUSTOMIZED
 
+  { name: "Luffy", category: "customized", style: "anime", image: "images/102.jpg" },
+  { name: "Usopp", category: "customized", style: "anime", image: "images/103.jpg" },  
+  { name: "Brook", category: "customized", style: "anime", image: "images/105.jpg" },
+  { name: "Franky", category: "customized", style: "anime", image: "images/104.jpg" },
+  { name: "Daisy", category: "customized", style: "other", image: "images/114.jpg" },  
+  { name: "Tulip", category: "customized", style: "other", image: "images/115.jpg" },
+  { name: "Cala Lily", category: "customized", style: "other", image: "images/116.jpg" },
+  { name: "Cute", category: "customized", style: "other", image: "images/110.jpg" },  
+  { name: "Crash Bandicoot", category: "customized", style: "game", image: "images/106.jpg" },  
+  { name: "Colorful Butterfly", category: "customized", style: "other", image: "images/109.jpg" },  
+  { name: "Colorful Coaster", category: "customized", style: "game", image: "images/111.jpg" },
+  { name: "Kratos", category: "customized", style: "game", image: "images/107.jpg" },
+  { name: "Fish", category: "customized", style: "other", image: "images/108.jpg" },
+  { name: "Skeleton", category: "customized", style: "other", image: "images/113.jpg" },
+
   { name: "Buttercup", category: "customized", style: "cartoon", image: "images/03.jpg" },
   { name: "Blossom", category: "customized", style: "cartoon", image: "images/02.jpg" },
   { name: "Bubbles", category: "customized", style: "cartoon", image: "images/01.jpg" },
